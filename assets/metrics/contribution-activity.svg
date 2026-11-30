@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img">
   <title>MY CODE, LATELY</title>
-<desc>749 GitHub contributions, 2026-08-02 to 2026-11-29. </desc>
+<desc>749 GitHub contributions, 2026-08-03 to 2026-11-30. </desc>
   <rect x="17" y="17" width="1160" height="350" rx="16" fill="#0A0A0A"/>
   <rect x="9" y="9" width="1160" height="350" rx="16" fill="#F5F0E6" stroke="#0A0A0A" stroke-width="3"/>
   <text x="48" y="67" fill="#0A0A0A" font-family="Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="1">MY CODE, LATELY</text>
@@ -14,9 +14,6 @@
     <polygon points="832.3,191.2 1086.3,199.2 997.0,295.3 743.0,287.3" fill="#EAE4D4" stroke="#7A7570" stroke-width="1.5" opacity="0.8"/>
   </g>
   <g>
-<g data-date="2026-08-02" data-count="0"><title>2026-08-02: 0 contributions</title>
-    <polygon points="191.3,172.2 215.3,183.0 191.3,193.8 167.3,183.0" fill="#EAE4D4" stroke="#0A0A0A" stroke-width="0.7"/>
-</g>
 <g data-date="2026-08-03" data-count="0"><title>2026-08-03: 0 contributions</title>
     <polygon points="176.4,182.3 200.4,193.1 176.4,203.9 152.4,193.1" fill="#EAE4D4" stroke="#0A0A0A" stroke-width="0.7"/>
 </g>
@@ -437,6 +434,9 @@
 </g>
 <g data-date="2026-11-24" data-count="0"><title>2026-11-24: 0 contributions</title>
     <polygon points="977.5,224.4 1001.5,235.2 977.5,246.0 953.5,235.2" fill="#EAE4D4" stroke="#0A0A0A" stroke-width="0.7"/>
+</g>
+<g data-date="2026-11-30" data-count="0"><title>2026-11-30: 0 contributions</title>
+    <polygon points="1040.4,216.3 1064.4,227.1 1040.4,237.9 1016.4,227.1" fill="#EAE4D4" stroke="#0A0A0A" stroke-width="0.7"/>
 </g>
 <g data-date="2026-11-07" data-count="41"><title>2026-11-07: 41 contributions</title>
     <polygon points="774.0,250.3 798.0,239.5 798.0,269.5 774.0,280.3" fill="#E5A800" stroke="#0A0A0A" stroke-width="0.7"/>

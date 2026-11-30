@@ -1,25 +1,11 @@
 {
   "username": "ryanlcruz",
-  "generated_at": "2026-11-29T15:01:47.072697Z",
-  "start": "2026-08-02",
-  "end": "2026-11-29",
-  "recent_start": "2026-10-31",
+  "generated_at": "2026-11-30T18:20:47.780137Z",
+  "start": "2026-08-03",
+  "end": "2026-11-30",
+  "recent_start": "2026-11-01",
   "include_private": false,
-  "repos": [
-    {
-      "name": "sentury-harness",
-      "url": "https://github.com/ryanlcruz/sentury-harness",
-      "commits": 1,
-      "topics": [
-        "agent-harness",
-        "agentic-ai",
-        "ai-agent"
-      ],
-      "languages": [
-        "Python"
-      ]
-    }
-  ],
+  "repos": [],
   "languages": {
     "Python": 6721389,
     "JavaScript": 1062358,
@@ -34,11 +20,6 @@
     "Go": 127465
   },
   "days": [
-    {
-      "date": "2026-08-02",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
     {
       "date": "2026-08-03",
       "contributionCount": 0,
@@ -631,6 +612,11 @@
     },
     {
       "date": "2026-11-29",
+      "contributionCount": 0,
+      "contributionLevel": "NONE"
+    },
+    {
+      "date": "2026-11-30",
       "contributionCount": 0,
       "contributionLevel": "NONE"
     }
