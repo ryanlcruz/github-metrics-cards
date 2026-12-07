@@ -1,9 +1,9 @@
 {
   "username": "ryanlcruz",
-  "generated_at": "2026-12-06T15:14:03.577621Z",
-  "start": "2026-08-09",
-  "end": "2026-12-06",
-  "recent_start": "2026-11-07",
+  "generated_at": "2026-12-07T18:25:41.555271Z",
+  "start": "2026-08-10",
+  "end": "2026-12-07",
+  "recent_start": "2026-11-08",
   "include_private": false,
   "repos": [],
   "languages": {
@@ -20,11 +20,6 @@
     "Go": 127465
   },
   "days": [
-    {
-      "date": "2026-08-09",
-      "contributionCount": 7,
-      "contributionLevel": "FIRST_QUARTILE"
-    },
     {
       "date": "2026-08-10",
       "contributionCount": 5,
@@ -617,6 +612,11 @@
     },
     {
       "date": "2026-12-06",
+      "contributionCount": 0,
+      "contributionLevel": "NONE"
+    },
+    {
+      "date": "2026-12-07",
       "contributionCount": 0,
       "contributionLevel": "NONE"
     }
